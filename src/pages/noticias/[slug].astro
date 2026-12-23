@@ -38,10 +38,10 @@ const jsonLd = {
 ---
 <BaseLayout title={data.title} description={data.description} image={data.image} type="article">
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
-  <article>
+  <article class="artigo">
     <span class="kicker"><a href={`/editoria/${data.editoria}/`}>{editoriaNome(data.editoria)}</a></span>
     <h1>{data.title}</h1>
-    <p><strong>{data.description}</strong></p>
+    <p class="lead">{data.description}</p>
     <p class="meta">
       Por <a href={`/autor/${data.author}/`}>{autor.nome}</a> · {fmtData(data.publishedAt)}
       {data.updatedAt && <> · Atualizado em {fmtData(data.updatedAt)}</>}
@@ -50,9 +50,9 @@ const jsonLd = {
       <p class="aviso-patrocinado"><strong>Conteúdo de parceiro:</strong> esta matéria foi produzida em parceria comercial e não faz parte da cobertura jornalística da redação. Veja nossa <a href="/politica-editorial/">Política Editorial</a>.</p>
     )}
     {data.image && (
-      <figure>
+      <figure class="capa">
         <img src={data.image} alt={data.title} loading="lazy" />
-        {data.imageCredit && <figcaption class="meta">Foto: {data.imageCredit}</figcaption>}
+        {data.imageCredit && <figcaption>Foto: {data.imageCredit}</figcaption>}
       </figure>
     )}
     <div class="corpo"><Content /></div>
@@ -65,9 +65,9 @@ const jsonLd = {
   </article>
 
   {relacionadas.length > 0 && (
-    <>
+    <section class="relacionadas">
       <h2>Leia também</h2>
       <div class="grade">{relacionadas.map((n) => <CardNoticia noticia={n} />)}</div>
-    </>
+    </section>
   )}
 </BaseLayout>
