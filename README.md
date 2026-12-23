@@ -56,7 +56,7 @@ npm run preview # prévia do build
 
 **Tamanhos (SEO):** factual do dia 350–600 palavras (mínimo 250); guia de
 serviço/atemporal 800–1.500 palavras, 2–3x por semana, linkado às matérias
-relacionadas. Foto ilustrativa do Wikimedia Commons com licença conferida
+relacionadas (mapa em `CLUSTERS.md`). Foto ilustrativa do Wikimedia Commons com licença conferida
 (domínio público/CC0/CC BY/CC BY-SA) e crédito visível.
 
 ## Estrutura
