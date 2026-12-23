@@ -71,6 +71,15 @@ const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
       .logo:hover{text-decoration:none}
       nav.editorias{display:flex;gap:1rem;flex-wrap:wrap;font-size:.95rem}
       nav.editorias a{color:#dbe7f5;font-weight:600}
+      .menu-btn{display:none;margin-left:auto;background:none;border:1px solid #3a5a80;border-radius:8px;color:#fff;font-size:1.25rem;line-height:1;padding:.45rem .65rem;cursor:pointer}
+      @media (max-width:820px){
+        header.topo .wrap{gap:.8rem}
+        .logo img{height:34px}
+        .menu-btn{display:block}
+        nav.editorias{display:none;width:100%;flex-direction:column;gap:0;padding:.4rem 0 .6rem}
+        nav.editorias.aberto{display:flex}
+        nav.editorias a{padding:.65rem .2rem;border-top:1px solid #14365c;font-size:1.02rem}
+      }
       main{padding:1.6rem 0 3rem}
       h1{font-size:2rem;line-height:1.2;margin:.4rem 0 .8rem}
       h2{font-size:1.35rem;margin:2rem 0 .8rem;border-bottom:3px solid var(--amarelo);padding-bottom:.3rem}
@@ -109,7 +118,8 @@ const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
     <header class="topo">
       <div class="wrap">
         <a class="logo" href="/" aria-label="365 Notícias — página inicial"><img src="/images/logo-365-noticias.svg" alt="365 Notícias" width="266" height="42" /></a>
-        <nav class="editorias" aria-label="Editorias">
+        <button class="menu-btn" id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-editorias">☰</button>
+        <nav class="editorias" id="menu-editorias" aria-label="Editorias">
           {EDITORIAS.map((e) => <a href={`/editoria/${e.slug}/`}>{e.nome}</a>)}
         </nav>
       </div>
@@ -130,6 +140,16 @@ const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
         <p>© {new Date().getFullYear()} 365 Notícias. Jornalismo diário com fontes oficiais, texto original e correções transparentes.</p>
       </div>
     </footer>
+    <script>
+      const btn = document.getElementById('menu-btn');
+      const nav = document.getElementById('menu-editorias');
+      btn?.addEventListener('click', () => {
+        const aberto = nav.classList.toggle('aberto');
+        btn.setAttribute('aria-expanded', String(aberto));
+        btn.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+        btn.textContent = aberto ? '✕' : '☰';
+      });
+    </script>
     <ConsentBanner />
   </body>
 </html>
