@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CardNoticia from '../../components/CardNoticia.astro';
+import { AUTORES } from '../../lib/site';
+import { getNoticiasPublicadas } from '../../lib/noticias';
+
+export function getStaticPaths() {
+  return Object.entries(AUTORES).map(([slug, autor]) => ({ params: { slug }, props: { slug, autor } }));
+}
+const { slug, autor } = Astro.props;
+const noticias = (await getNoticiasPublicadas()).filter((n) => n.data.author === slug);
+---
+<BaseLayout title={autor.nome} description={autor.bio}>
+  <span class="kicker">Autor</span>
+  <h1>{autor.nome}</h1>
+  <p>{autor.bio}</p>
+  <h2>Matérias publicadas</h2>
+  {noticias.length > 0 ? (
+    <div class="grade">{noticias.map((n) => <CardNoticia noticia={n} />)}</div>
+  ) : (
+    <p>Nenhuma matéria publicada ainda.</p>
+  )}
+</BaseLayout>

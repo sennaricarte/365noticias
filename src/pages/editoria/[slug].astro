@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CardNoticia from '../../components/CardNoticia.astro';
+import { EDITORIAS } from '../../lib/site';
+import { getNoticiasPublicadas } from '../../lib/noticias';
+
+export function getStaticPaths() {
+  return EDITORIAS.map((e) => ({ params: { slug: e.slug }, props: { editoria: e } }));
+}
+const { editoria } = Astro.props;
+const noticias = (await getNoticiasPublicadas()).filter((n) => n.data.editoria === editoria.slug);
+---
+<BaseLayout title={editoria.nome} description={editoria.descricao}>
+  <span class="kicker">Editoria</span>
+  <h1>{editoria.nome}</h1>
+  <p>{editoria.descricao}</p>
+  {noticias.length > 0 ? (
+    <div class="grade">{noticias.map((n) => <CardNoticia noticia={n} />)}</div>
+  ) : (
+    <p>Ainda não há matérias publicadas nesta editoria. Volte em breve — publicamos todos os dias.</p>
+  )}
+</BaseLayout>

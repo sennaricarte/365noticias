@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CardNoticia from '../components/CardNoticia.astro';
+import { EDITORIAS, SITE, editoriaNome, fmtData } from '../lib/site';
+import { getNoticiasPublicadas, urlNoticia } from '../lib/noticias';
+
+const noticias = await getNoticiasPublicadas();
+const [manchete, ...resto] = noticias;
+const ultimas = resto.slice(0, 9);
+---
+<BaseLayout title={SITE.name}>
+  {manchete ? (
+    <section class="manchete">
+      <span class="kicker">{editoriaNome(manchete.data.editoria)}</span>
+      <h1><a href={urlNoticia(manchete)}>{manchete.data.title}</a></h1>
+      <p>{manchete.data.description}</p>
+      <p class="meta">{fmtData(manchete.data.publishedAt)}</p>
+    </section>
+  ) : (
+    <section class="manchete">
+      <h1>365 Notícias</h1>
+      <p>Notícias todos os dias, com clareza, contexto e utilidade. As primeiras matérias chegam em breve.</p>
+    </section>
+  )}
+
+  {ultimas.length > 0 && (
+    <>
+      <h2>Últimas notícias</h2>
+      <div class="grade">{ultimas.map((n) => <CardNoticia noticia={n} />)}</div>
+    </>
+  )}
+
+  {EDITORIAS.map((e) => {
+    const daEditoria = noticias.filter((n) => n.data.editoria === e.slug).slice(0, 3);
+    if (daEditoria.length === 0) return null;
+    return (
+      <>
+        <h2><a href={`/editoria/${e.slug}/`}>{e.nome}</a></h2>
+        <div class="grade">{daEditoria.map((n) => <CardNoticia noticia={n} />)}</div>
+      </>
+    );
+  })}
+</BaseLayout>

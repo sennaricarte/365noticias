@@ -1,0 +1,13 @@
+---
+import { editoriaNome, fmtData } from '../lib/site';
+import { urlNoticia, type Noticia } from '../lib/noticias';
+interface Props { noticia: Noticia }
+const { noticia } = Astro.props;
+const { data } = noticia;
+---
+<article class="card">
+  <span class="kicker">{editoriaNome(data.editoria)}</span>
+  <h3><a href={urlNoticia(noticia)}>{data.title}</a></h3>
+  <p>{data.description}</p>
+  <p class="meta">{fmtData(data.publishedAt)}{data.sponsored ? ' · Conteúdo de parceiro' : ''}</p>
+</article>
