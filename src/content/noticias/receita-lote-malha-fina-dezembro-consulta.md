@@ -8,7 +8,7 @@ image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ag%C3%AAncia_da
 imageCredit: "Marcos Elias de Oliveira Júnior / Wikimedia Commons (Public domain)"
 sourceName: "Agência Brasil / Receita Federal"
 sourceUrl: "https://www.confere.org.br/wordpress/receita-abre-consulta-a-lote-da-malha-fina-do-imposto-de-renda/"
-tags: ["imposto de renda", "restituição", "malha fina", "receita federal"]
+tags: ["imposto de renda", "restituição", "malha fina", "receita federal", "dia a dia"]
 sponsored: false
 draft: false
 ---

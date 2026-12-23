@@ -61,7 +61,11 @@ const jsonLd = {
         ? <a href={data.sourceUrl} rel="noopener" target="_blank">{data.sourceName}</a>
         : data.sourceName}</p>
     )}
-    {data.tags.length > 0 && <p class="meta">Tags: {data.tags.join(', ')}</p>}
+    {data.tags.length > 0 && (
+      <p class="meta">Tags: {data.tags.map((t, i) => (
+        <>{i > 0 && ', '}{t === 'dia a dia' ? <a href="/tag/dia-a-dia/">dia a dia</a> : t}</>
+      ))}</p>
+    )}
   </article>
 
   {relacionadas.length > 0 && (

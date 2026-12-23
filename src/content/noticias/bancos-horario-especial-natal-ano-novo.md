@@ -8,7 +8,7 @@ image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Ag%C3%AAncia_da
 imageCredit: "Fronteira / Wikimedia Commons (CC BY-SA 4.0)"
 sourceName: "Febraban"
 sourceUrl: "https://portal.febraban.org.br:443/noticia/4540/pt-br"
-tags: ["bancos", "natal", "pix", "feriados", "serviço"]
+tags: ["bancos", "natal", "pix", "feriados", "serviço", "dia a dia"]
 sponsored: false
 draft: false
 ---

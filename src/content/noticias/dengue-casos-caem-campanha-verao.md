@@ -8,7 +8,7 @@ image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Magnified_image
 imageCredit: "NIAID / Wikimedia Commons (CC BY 2.0)"
 sourceName: "Ministério da Saúde (gov.br)"
 sourceUrl: "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/para/2026/novembro/ministerio-da-saude-promove-dia-d-de-combate-a-dengue-e-lanca-campanha-de-prevencao-as-arboviroses-no-para"
-tags: ["dengue", "saúde", "vacinação", "verão", "prevenção"]
+tags: ["dengue", "saúde", "vacinação", "verão", "prevenção", "dia a dia"]
 sponsored: false
 draft: false
 ---

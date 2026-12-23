@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CardNoticia from '../../components/CardNoticia.astro';
+import { getNoticiasPublicadas } from '../../lib/noticias';
+
+export async function getStaticPaths() {
+  const noticias = await getNoticiasPublicadas();
+  const COLECOES = ['dia a dia'];
+  const tags = COLECOES.filter((t) => noticias.some((n) => n.data.tags.includes(t)));
+  return tags.map((tag) => ({
+    params: { tag: tag.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, '-') },
+    props: { tag, itens: noticias.filter((n) => n.data.tags.includes(tag)) },
+  }));
+}
+const { tag, itens } = Astro.props;
+const titulo = tag === 'dia a dia' ? 'Dia a Dia' : tag;
+---
+<BaseLayout title={titulo} description={`Matérias do 365 Notícias sobre ${titulo}.`}>
+  <span class="kicker">Coleção</span>
+  <h1>{titulo}</h1>
+  <div class="grade">{itens.map((n) => <CardNoticia noticia={n} />)}</div>
+</BaseLayout>

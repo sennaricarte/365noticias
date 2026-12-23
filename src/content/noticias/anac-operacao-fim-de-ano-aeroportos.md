@@ -8,7 +8,7 @@ image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Ferenc_Liszt_In
 imageCredit: "DavidivardiIL / Wikimedia Commons (CC BY 4.0)"
 sourceName: "Anac (gov.br)"
 sourceUrl: "https://www.gov.br/anac/pt-br/noticias/2026/anac-intensifica-fiscalizacao-em-19-aeroportos-para-garantir-viagens-mais-tranquilas-no-fim-de-ano"
-tags: ["aeroportos", "viagens", "anac", "direitos do passageiro", "fim de ano"]
+tags: ["aeroportos", "viagens", "anac", "direitos do passageiro", "fim de ano", "dia a dia"]
 sponsored: false
 draft: false
 ---

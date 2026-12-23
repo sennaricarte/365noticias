@@ -8,7 +8,7 @@ const noticias = defineCollection({
     description: z.string(),
     editoria: z.enum([
       'brasil', 'economia', 'negocios', 'tecnologia',
-      'cidades', 'saude-educacao', 'esporte-cultura',
+      'cidades', 'saude-educacao', 'esporte-cultura', 'curiosidades',
     ]),
     author: z.string().default('redacao'),
     publishedAt: z.coerce.date(),

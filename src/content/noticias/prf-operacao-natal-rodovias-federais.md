@@ -8,7 +8,7 @@ image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/BR-101%2C_Jo%C3
 imageCredit: "Marcos Elias de Oliveira Júnior / Wikimedia Commons (CC0)"
 sourceName: "Polícia Rodoviária Federal (gov.br)"
 sourceUrl: "https://www.gov.br/prf/pt-br/noticias/estaduais/parana/2026/dezembro/230900"
-tags: ["prf", "rodovias", "natal", "viagem", "trânsito"]
+tags: ["prf", "rodovias", "natal", "viagem", "trânsito", "dia a dia"]
 sponsored: false
 draft: false
 ---

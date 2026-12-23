@@ -13,6 +13,7 @@ export const EDITORIAS = [
   { slug: 'cidades', nome: 'Cidades', descricao: 'Serviços públicos, transporte, obras e fatos locais de relevância nacional.' },
   { slug: 'saude-educacao', nome: 'Saúde e Educação', descricao: 'Campanhas oficiais, calendários, regras e serviços.' },
   { slug: 'esporte-cultura', nome: 'Esporte e Cultura', descricao: 'Fatos de grande repercussão nacional.' },
+  { slug: 'curiosidades', nome: 'Curiosidades', descricao: 'Histórias, origens e fatos surpreendentes — sempre com fonte.' },
 ] as const;
 
 export type EditoriaSlug = (typeof EDITORIAS)[number]['slug'];

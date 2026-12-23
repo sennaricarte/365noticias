@@ -65,6 +65,18 @@ atualizado a cada matéria nova relevante.
   - Status: a criar (semana 6)
 - **Satélites:** projeção de vendas de Natal (CNC)
 
+### 7. Curiosidades (editoria Curiosidades)
+- **Pilar:** a definir a partir das primeiras curiosidades publicadas
+  (candidatos: origens de nomes e datas, recordes brasileiros).
+- **Regra:** curiosidade só entra com fonte e fato conferido — nada de
+  clickbait. Conteúdo atemporal, pensado para Discover e compartilhamento.
+- **Satélites:** a publicar.
+
+### Coleção Dia a Dia (tag)
+- Tag `dia a dia` nas matérias de serviço de todas as editorias; página
+  `/tag/dia-a-dia/` reúne a coleção sem competir com as editorias.
+  Promover a editoria só se o tráfego superar o de uma editoria existente.
+
 ### Sem cluster (por enquanto)
 - Brasil/política institucional (ex.: súmula do STF): entra na editoria;
   cluster só nasce se houver demanda recorrente comprovada no GSC.

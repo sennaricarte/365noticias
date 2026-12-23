@@ -8,7 +8,7 @@ image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Heat_wave_refre
 imageCredit: "Instant Vantage / Wikimedia Commons (CC BY-SA 2.0)"
 sourceName: "Inmet"
 sourceUrl: "https://www.fatoemdia.com.br/noticia/inmet-semana-natal-calor-chuva-2026/"
-tags: ["calor", "inmet", "previsão do tempo", "saúde", "natal"]
+tags: ["calor", "inmet", "previsão do tempo", "saúde", "natal", "dia a dia"]
 sponsored: false
 draft: false
 ---
