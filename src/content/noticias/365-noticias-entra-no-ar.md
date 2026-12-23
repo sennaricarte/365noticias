@@ -4,6 +4,8 @@ description: "Novo portal brasileiro publica todos os dias sobre Brasil, economi
 editoria: brasil
 author: redacao
 publishedAt: 2026-12-23T08:00:00-03:00
+image: "/images/capa-365-noticias.svg"
+imageCredit: "Arte: 365 Notícias"
 tags: ["365 Notícias", "portal", "jornalismo"]
 sponsored: false
 draft: false
