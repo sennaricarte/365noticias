@@ -8,7 +8,7 @@ interface Props {
   image?: string;
   type?: 'website' | 'article';
 }
-const { title, description = SITE.description, image, type = 'website' } = Astro.props;
+const { title, description = SITE.description, image = '/images/capa-365-noticias.svg', type = 'website' } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
 ---
@@ -22,14 +22,40 @@ const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="theme-color" content="#002245" />
+    <link rel="preconnect" href="https://upload.wikimedia.org" />
+    <link rel="preconnect" href="https://thumb.wikimedia.org" />
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:type" content={type} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="pt_BR" />
-    {image && <meta property="og:image" content={new URL(image, SITE.url).href} />}
-    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
+    <meta property="og:image" content={new URL(image, SITE.url).href} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'NewsMediaOrganization',
+          '@id': `${SITE.url}/#organizacao`,
+          name: SITE.name,
+          url: SITE.url,
+          logo: { '@type': 'ImageObject', url: `${SITE.url}/images/logo-365-noticias.svg` },
+          publishingPrinciples: `${SITE.url}/politica-editorial/`,
+          correctionsPolicy: `${SITE.url}/correcoes/`,
+        },
+        {
+          '@type': 'WebSite',
+          '@id': `${SITE.url}/#site`,
+          name: SITE.name,
+          url: SITE.url,
+          inLanguage: 'pt-BR',
+          publisher: { '@id': `${SITE.url}/#organizacao` },
+        },
+      ],
+    })} />
     <slot name="head" />
     <style is:global>
       :root{--azul:#002245;--amarelo:#fecf06;--texto:#1a1a1a;--cinza:#5b6572;--linha:#e3e7ec;--fundo:#fff}
