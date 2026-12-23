@@ -1,6 +1,6 @@
 # 365 Notícias
 
-Portal brasileiro de notícias diárias (Astro + Vercel). Domínio canônico: https://365noticias.com.br
+Portal brasileiro de notícias diárias (Astro + Cloudflare Workers). Domínio canônico: https://365noticias.com.br
 
 Recorte editorial: Brasil, economia do dia a dia, negócios, tecnologia, cidades,
 saúde/educação, esporte/cultura. Regras completas em `/politica-editorial/`
@@ -21,7 +21,7 @@ npm run preview # prévia do build
    `/noticias/<slug-da-materia>/`).
 2. Preencha o frontmatter (veja os modelos abaixo) e escreva o texto em Markdown.
 3. `draft: true` mantém fora do site; `draft: false` publica no próximo deploy.
-4. Commit + push na `main` → Vercel publica.
+4. Commit + push na `main` → Cloudflare publica (Workers Builds conectado ao GitHub).
 
 ### Frontmatter
 
@@ -64,7 +64,7 @@ npm run preview # prévia do build
 
 ## Medição (inativa)
 
-Estrutura pronta, sem nenhum ID: defina `PUBLIC_GTM_ID` no ambiente (Vercel) para
+Estrutura pronta, sem nenhum ID: defina `PUBLIC_GTM_ID` no ambiente (Cloudflare: Settings > Variables, ou .env local) para
 ativar. O GTM só carrega **após o consentimento** no banner LGPD
 (`src/components/ConsentBanner.astro`). Sem a variável, nada carrega e o banner
 nem aparece.
@@ -72,8 +72,30 @@ nem aparece.
 ## Pendências de lançamento
 
 - [ ] Registrar o domínio 365noticias.com.br e apontar o DNS
-- [ ] Conectar o repositório à Vercel e configurar o domínio
+- [x] Domínio registrado no Registro.br (23/12/2026)
+- [ ] Adicionar o domínio à Cloudflare e trocar os nameservers no Registro.br
+- [ ] Conectar o repositório em Workers & Pages (build: npm run build · deploy: npx wrangler deploy) e vincular o domínio 365noticias.com.br + www
 - [ ] Dados institucionais reais (responsável, contato da redação) em Sobre/Contato
 - [ ] Autores reais em `src/lib/site.ts` (hoje: Redação 365 Notícias)
 - [ ] `PUBLIC_GTM_ID` quando a medição for ativada
 - [ ] Google Search Console + Google News (sitemap de notícias já gerado)
+
+## Deploy na Cloudflare (Workers)
+
+O site é estático (`dist/`) e roda como Cloudflare Worker com static assets
+(`wrangler.jsonc` na raiz).
+
+**Primeira vez:**
+1. Cloudflare Dashboard → **Add a site** → `365noticias.com.br` (plano Free).
+2. No Registro.br, trocar os servidores DNS pelos nameservers que a Cloudflare indicar.
+3. Workers & Pages → **Create** → **Import a repository** → `sennaricarte/365noticias`.
+   - Build command: `npm run build`
+   - Deploy command: `npx wrangler deploy`
+4. No Worker criado → **Settings → Domains & Routes** → adicionar `365noticias.com.br` e `www.365noticias.com.br`.
+5. SSL/TLS → modo **Full (strict)**; ativar **Always Use HTTPS**.
+
+**Deploy manual (alternativa):** `npm run deploy` (exige `npx wrangler login` antes).
+
+Variáveis de ambiente (ex.: `PUBLIC_GTM_ID`) ficam em Settings → Variables do
+Worker — atenção: variável `PUBLIC_*` do Astro é lida **no build**, então
+alterar exige novo deploy.
