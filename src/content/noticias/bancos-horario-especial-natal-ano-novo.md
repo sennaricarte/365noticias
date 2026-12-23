@@ -4,6 +4,8 @@ description: "Agências atendem das 9h às 11h nesta quinta (24) no fuso de Bras
 editoria: economia
 author: redacao
 publishedAt: 2026-12-23T08:10:00-03:00
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Ag%C3%AAncia_da_Caixa_Econ%C3%B4mica_Federal_em_Paratinga%2C_janeiro_de_2023.jpg/1280px-Ag%C3%AAncia_da_Caixa_Econ%C3%B4mica_Federal_em_Paratinga%2C_janeiro_de_2023.jpg"
+imageCredit: "Fronteira / Wikimedia Commons (CC BY-SA 4.0)"
 sourceName: "Febraban"
 sourceUrl: "https://portal.febraban.org.br:443/noticia/4540/pt-br"
 tags: ["bancos", "natal", "pix", "feriados", "serviço"]
@@ -26,3 +28,5 @@ Contas de consumo, como água, energia elétrica e telefone, com vencimento nos 
 A recomendação prática é simples: quem depende de atendimento presencial deve ir à agência até quarta-feira (30) — ou aproveitar a janela curta de duas horas desta quinta (24). Para o restante, os canais digitais cobrem a maior parte das operações. Salas de autoatendimento podem ficar disponíveis em fins de semana e feriados, mas isso fica a critério de cada instituição.
 
 *Com informações da Febraban, em comunicado divulgado em 11 de dezembro de 2026.*
+
+*Foto ilustrativa: [Fronteira](https://commons.wikimedia.org/wiki/File:Ag%C3%AAncia_da_Caixa_Econ%C3%B4mica_Federal_em_Paratinga,_janeiro_de_2023.jpg) / Wikimedia Commons ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)).*

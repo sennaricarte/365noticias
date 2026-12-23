@@ -6,6 +6,7 @@ const { noticia } = Astro.props;
 const { data } = noticia;
 ---
 <article class="card">
+  {data.image && <a href={urlNoticia(noticia)}><img class="card-img" src={data.image} alt="" loading="lazy" /></a>}
   <span class="kicker">{editoriaNome(data.editoria)}</span>
   <h3><a href={urlNoticia(noticia)}>{data.title}</a></h3>
   <p>{data.description}</p>

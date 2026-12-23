@@ -4,6 +4,8 @@ description: "Lote contempla 141.594 contribuintes e soma R$ 498,5 milhões em r
 editoria: economia
 author: redacao
 publishedAt: 2026-12-23T08:25:00-03:00
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ag%C3%AAncia_da_Receita_Federal_de_Sousa_%28PB%29.jpg/1280px-Ag%C3%AAncia_da_Receita_Federal_de_Sousa_%28PB%29.jpg"
+imageCredit: "Marcos Elias de Oliveira Júnior / Wikimedia Commons (Public domain)"
 sourceName: "Agência Brasil / Receita Federal"
 sourceUrl: "https://www.confere.org.br/wordpress/receita-abre-consulta-a-lote-da-malha-fina-do-imposto-de-renda/"
 tags: ["imposto de renda", "restituição", "malha fina", "receita federal"]
@@ -26,3 +28,5 @@ Se, por algum motivo, a restituição não for depositada na conta informada na 
 Para quem regularizou a declaração recentemente e não entrou neste lote, a orientação é acompanhar os próximos lotes residuais, divulgados mensalmente pela Receita. Manter os dados bancários e a chave Pix do tipo CPF atualizados na declaração evita atrasos no crédito.
 
 *Com informações da Agência Brasil, a partir de dados da Receita Federal divulgados em 22 de dezembro de 2026.*
+
+*Foto ilustrativa: [Marcos Elias de Oliveira Júnior](https://commons.wikimedia.org/wiki/File:Ag%C3%AAncia_da_Receita_Federal_de_Sousa_(PB).jpg) / Wikimedia Commons (Public domain).*

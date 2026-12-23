@@ -4,6 +4,8 @@ description: "Operação Natal 2026 vai de quinta (24) a domingo (27), dentro da
 editoria: cidades
 author: redacao
 publishedAt: 2026-12-23T09:00:00-03:00
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/BR-101%2C_Jo%C3%A3o_Pessoa_%28PB%29.jpg/1280px-BR-101%2C_Jo%C3%A3o_Pessoa_%28PB%29.jpg"
+imageCredit: "Marcos Elias de Oliveira Júnior / Wikimedia Commons (CC0)"
 sourceName: "Polícia Rodoviária Federal (gov.br)"
 sourceUrl: "https://www.gov.br/prf/pt-br/noticias/estaduais/parana/2026/dezembro/230900"
 tags: ["prf", "rodovias", "natal", "viagem", "trânsito"]
@@ -24,3 +26,5 @@ Para melhorar a segurança e a fluidez, haverá restrição à circulação de d
 As orientações da PRF são diretas: planeje a viagem e confira as condições do veículo antes de sair; respeite os limites de velocidade e mantenha distância segura; não ultrapasse em locais proibidos, especialmente em trechos de pista simples; não dirija após consumir bebidas alcoólicas; use o cinto de segurança em todos os bancos; transporte crianças com o dispositivo de retenção adequado; e não use o celular ao volante. Em caso de emergência nas rodovias federais, o telefone é 191.
 
 *Com informações da Polícia Rodoviária Federal, em comunicado publicado em 18 de dezembro de 2026 e atualizado em 21 de dezembro.*
+
+*Foto ilustrativa: [Marcos Elias de Oliveira Júnior](https://commons.wikimedia.org/wiki/File:BR-101,_Jo%C3%A3o_Pessoa_(PB).jpg) / Wikimedia Commons ([CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)).*

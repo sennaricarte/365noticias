@@ -4,6 +4,8 @@ description: "Regra vale para União, estados, Distrito Federal e municípios e 
 editoria: brasil
 author: redacao
 publishedAt: 2026-12-23T08:50:00-03:00
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg/1280px-Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg"
+imageCredit: "Rodrigo Rocatto / Wikimedia Commons (CC BY-SA 4.0)"
 sourceName: "Agência Brasil"
 sourceUrl: "https://evanews.com.br/noticia/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-as-esferas-xdldxj"
 tags: ["stf", "contas públicas", "congresso", "fiscal"]
@@ -28,3 +30,5 @@ A exigência está prevista no artigo 113 do Ato das Disposições Constituciona
 Apesar da aprovação pelo plenário, a súmula depende de publicação oficial para produzir efeitos obrigatórios. A partir daí, o entendimento deverá orientar decisões judiciais e a atuação da administração pública em todo o país — inclusive em votações de fim de ano, período em que tradicionalmente avançam projetos com impacto no orçamento.
 
 *Com informações da Agência Brasil, em matéria publicada em 21 de dezembro de 2026.*
+
+*Foto ilustrativa: [Rodrigo Rocatto](https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg) / Wikimedia Commons ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)).*

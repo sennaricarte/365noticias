@@ -4,6 +4,8 @@ description: "Vestuário lidera o faturamento esperado, seguido por hiper e supe
 editoria: negocios
 author: redacao
 publishedAt: 2026-12-23T09:05:00-03:00
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Christmas_decorations_at_the_Indooroopilly_Shopping_Centre%2C_Australia%2C_2020%2C_01.jpg/1280px-Christmas_decorations_at_the_Indooroopilly_Shopping_Centre%2C_Australia%2C_2020%2C_01.jpg"
+imageCredit: "Chris Olszewski / Wikimedia Commons (CC BY-SA 4.0)"
 sourceName: "CNC"
 sourceUrl: "https://portal-bucket.azureedge.net/wp-content/sites/382/2026/11/Analises-Economicas-Natal-2026.pdf"
 tags: ["comércio", "natal", "varejo", "vendas", "emprego temporário"]
@@ -26,3 +28,5 @@ A cesta de produtos mais consumidos nesta época também pesa: os preços medido
 Para atender ao maior volume sazonal de vendas, a CNC estima a contratação de 103,3 mil trabalhadores temporários — 1,5 mil a menos que as 104,8 mil vagas criadas para a mesma data do ano passado. Os maiores volumes devem se concentrar em hiper e supermercados, com 47,18 mil vagas, e em vestuário, com 18,99 mil. A confederação projeta ainda a efetivação de apenas 3,2% dos temporários, o menor percentual em sete anos, em meio à incerteza sobre o custo da hora trabalhada com o fim da escala 6x1 no período que antecede a data.
 
 *Com informações da CNC, na análise econômica de Natal 2026 divulgada em dezembro.*
+
+*Foto ilustrativa: [Chris Olszewski](https://commons.wikimedia.org/wiki/File:Christmas_decorations_at_the_Indooroopilly_Shopping_Centre,_Australia,_2020,_01.jpg) / Wikimedia Commons ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)).*

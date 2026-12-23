@@ -4,6 +4,8 @@ description: "Dados cadastrais ficaram expostos entre agosto e novembro por falh
 editoria: tecnologia
 author: redacao
 publishedAt: 2026-12-23T08:40:00-03:00
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_%2816011634694%29.jpg/1280px-Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_%2816011634694%29.jpg"
+imageCredit: "Senado Federal / Wikimedia Commons (CC BY 2.0)"
 sourceName: "Agência Brasil / Banco Central"
 sourceUrl: "https://gazetadoparana.com.br/publico/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix"
 tags: ["pix", "banco central", "segurança digital", "dados pessoais"]
@@ -26,3 +28,5 @@ A exposição de dados não significa necessariamente que todas as informações
 O BC informou que o caso será investigado e que sanções poderão ser aplicadas. A legislação prevê multa, suspensão ou até exclusão do sistema do Pix, dependendo da gravidade. Em nota, a Neon afirmou ter identificado um padrão incomum de consultas a dados cadastrais do Pix, mas descartou vazamento e uso de dados por terceiros, reforçando que não houve exposição de dados sensíveis ou protegidos por sigilo bancário. Em todos os 27 incidentes com chaves Pix registrados até agora, foram expostas informações cadastrais, sem exposição de senhas e saldos.
 
 *Com informações da Agência Brasil, a partir de comunicado do Banco Central de 22 de dezembro de 2026.*
+
+*Foto ilustrativa: [Senado Federal](https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16011634694).jpg) / Wikimedia Commons ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0)).*

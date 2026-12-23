@@ -4,6 +4,8 @@ description: "Foram 489,1 mil casos prováveis de janeiro a outubro, contra 1,5 
 editoria: saude-educacao
 author: redacao
 publishedAt: 2026-12-23T09:10:00-03:00
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Magnified_image_of_Aedes_aegypti_mosquito_taking_a_blood_meal.jpg/1280px-Magnified_image_of_Aedes_aegypti_mosquito_taking_a_blood_meal.jpg"
+imageCredit: "NIAID / Wikimedia Commons (CC BY 2.0)"
 sourceName: "Ministério da Saúde (gov.br)"
 sourceUrl: "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/para/2026/novembro/ministerio-da-saude-promove-dia-d-de-combate-a-dengue-e-lanca-campanha-de-prevencao-as-arboviroses-no-para"
 tags: ["dengue", "saúde", "vacinação", "verão", "prevenção"]
@@ -24,3 +26,5 @@ A vacinação integra as estratégias de enfrentamento. O Sistema Único de Saú
 A orientação do Ministério da Saúde é manter os cuidados de prevenção ao longo de todo o ano: eliminar recipientes que possam acumular água, manter caixas d'água e reservatórios tampados, limpar calhas e ralos e descartar corretamente objetos que viram criadouro no quintal. Com o calor e as chuvas do verão, qualquer recipiente com água parada pode acelerar a reprodução do mosquito — e é justamente no período de festas e viagens que muita casa fica fechada, sem ninguém para notar o problema.
 
 *Com informações do Ministério da Saúde, em comunicado publicado em 27 de novembro de 2026.*
+
+*Foto ilustrativa: [NIAID](https://commons.wikimedia.org/wiki/File:Magnified_image_of_Aedes_aegypti_mosquito_taking_a_blood_meal.jpg) / Wikimedia Commons ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0)).*
