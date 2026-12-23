@@ -36,7 +36,7 @@ Fora do escopo: fofoca de celebridades, crime policialesco detalhado, opinião p
 - Título promete apenas o que o texto entrega. Sem caixa alta sensacionalista, sem "você não vai acreditar", sem pergunta isca.
 - Primeiro parágrafo responde: o quê, quem, quando, onde e por que importa.
 - Linguagem clara, frases curtas, termos técnicos explicados.
-- Matéria factual mínima: 250 palavras com contexto. Nota curta só para fato urgente, atualizada depois.
+- **Tamanho por formato:** matéria factual do dia entre **350 e 600 palavras** com contexto (mínimo absoluto de 250; nota curta só para fato urgente, atualizada depois). **Guia de serviço/atemporal** entre **800 e 1.500 palavras**, publicado 2–3 vezes por semana a partir das pautas do dia e linkado às matérias relacionadas. Notícia não ganha tamanho com enchimento: frescor, fonte e clareza valem mais que contagem de palavras.
 - Datas, valores e nomes conferidos antes da publicação.
 
 ## 5. Autoria e transparência
