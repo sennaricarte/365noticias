@@ -1,83 +1,11 @@
 ---
-import { render } from 'astro:content';
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import CardNoticia from '../../components/CardNoticia.astro';
-import { AUTORES, SITE, editoriaNome, fmtData } from '../../lib/site';
-import { getNoticiasPublicadas, urlNoticia } from '../../lib/noticias';
+import Artigo from '../../components/Artigo.astro';
+import { getNoticiasPublicadas } from '../../lib/noticias';
 
 export async function getStaticPaths() {
   const noticias = await getNoticiasPublicadas();
   return noticias.map((n) => ({ params: { slug: n.id }, props: { noticia: n } }));
 }
 const { noticia } = Astro.props;
-const { data } = noticia;
-const { Content } = await render(noticia);
-const autor = AUTORES[data.author] ?? { nome: data.author, bio: '' };
-const relacionadas = (await getNoticiasPublicadas())
-  .filter((n) => n.data.editoria === data.editoria && n.id !== noticia.id)
-  .slice(0, 3);
-
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'NewsArticle',
-  headline: data.title,
-  description: data.description,
-  datePublished: data.publishedAt.toISOString(),
-  dateModified: (data.updatedAt ?? data.publishedAt).toISOString(),
-  author: { '@type': 'Person', name: autor.nome, url: `${SITE.url}/autor/${data.author}/` },
-  publisher: { '@id': `${SITE.url}/#organizacao` },
-  isPartOf: { '@id': `${SITE.url}/#site` },
-  inLanguage: 'pt-BR',
-  mainEntityOfPage: `${SITE.url}${urlNoticia(noticia)}`,
-  articleSection: editoriaNome(data.editoria),
-  ...(data.image ? { image: [new URL(data.image, SITE.url).href] } : {}),
-};
 ---
-<BaseLayout title={data.title} description={data.description} image={data.image} type="article">
-  <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
-  <script type="application/ld+json" slot="head" set:html={JSON.stringify({
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Início', item: `${SITE.url}/` },
-      { '@type': 'ListItem', position: 2, name: editoriaNome(data.editoria), item: `${SITE.url}/editoria/${data.editoria}/` },
-      { '@type': 'ListItem', position: 3, name: data.title, item: `${SITE.url}${urlNoticia(noticia)}` },
-    ],
-  })} />
-  <article class="artigo">
-    <span class="kicker"><a href={`/editoria/${data.editoria}/`}>{editoriaNome(data.editoria)}</a></span>
-    <h1>{data.title}</h1>
-    <p class="lead">{data.description}</p>
-    <p class="meta">
-      Por <a href={`/autor/${data.author}/`}>{autor.nome}</a> · {fmtData(data.publishedAt)}
-      {data.updatedAt && <> · Atualizado em {fmtData(data.updatedAt)}</>}
-    </p>
-    {data.sponsored && (
-      <p class="aviso-patrocinado"><strong>Conteúdo de parceiro:</strong> esta matéria foi produzida em parceria comercial e não faz parte da cobertura jornalística da redação. Veja nossa <a href="/politica-editorial/">Política Editorial</a>.</p>
-    )}
-    {data.image && (
-      <figure class="capa">
-        <img src={data.image} alt={data.title} loading="lazy" />
-        {data.imageCredit && <figcaption>Foto: {data.imageCredit}</figcaption>}
-      </figure>
-    )}
-    <div class="corpo"><Content /></div>
-    {data.sourceName && (
-      <p class="meta">Fonte: {data.sourceUrl
-        ? <a href={data.sourceUrl} rel="noopener" target="_blank">{data.sourceName}</a>
-        : data.sourceName}</p>
-    )}
-    {data.tags.length > 0 && (
-      <p class="meta">Tags: {data.tags.map((t, i) => (
-        <>{i > 0 && ', '}{t === 'dia a dia' ? <a href="/tag/dia-a-dia/">dia a dia</a> : t}</>
-      ))}</p>
-    )}
-  </article>
-
-  {relacionadas.length > 0 && (
-    <section class="relacionadas">
-      <h2>Leia também</h2>
-      <div class="grade">{relacionadas.map((n) => <CardNoticia noticia={n} />)}</div>
-    </section>
-  )}
-</BaseLayout>
+<Artigo noticia={noticia} />

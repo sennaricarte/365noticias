@@ -1,0 +1,8 @@
+---
+import { getEntry } from 'astro:content';
+import Artigo from '../../../../components/Artigo.astro';
+
+const noticia = await getEntry('noticias', 'legado-covid-depressao-memoria-sono');
+if (!noticia) throw new Error('Matéria legado não encontrada: legado-covid-depressao-memoria-sono');
+---
+<Artigo noticia={noticia} urlCanonico="/2022/02/19/covid-aumenta-propensao-a-depressao-perda-da-memoria-e-disturbio-do-sono-aponta-estudo/" />

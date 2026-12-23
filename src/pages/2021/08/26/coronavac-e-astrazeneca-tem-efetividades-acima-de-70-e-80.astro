@@ -1,0 +1,8 @@
+---
+import { getEntry } from 'astro:content';
+import Artigo from '../../../../components/Artigo.astro';
+
+const noticia = await getEntry('noticias', 'legado-coronavac-astrazeneca-efetividade');
+if (!noticia) throw new Error('Matéria legado não encontrada: legado-coronavac-astrazeneca-efetividade');
+---
+<Artigo noticia={noticia} urlCanonico="/2021/08/26/coronavac-e-astrazeneca-tem-efetividades-acima-de-70-e-80/" />

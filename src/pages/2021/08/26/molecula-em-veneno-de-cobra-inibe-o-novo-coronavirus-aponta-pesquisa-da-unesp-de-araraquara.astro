@@ -1,0 +1,8 @@
+---
+import { getEntry } from 'astro:content';
+import Artigo from '../../../../components/Artigo.astro';
+
+const noticia = await getEntry('noticias', 'legado-molecula-veneno-cobra-coronavirus-unesp');
+if (!noticia) throw new Error('Matéria legado não encontrada: legado-molecula-veneno-cobra-coronavirus-unesp');
+---
+<Artigo noticia={noticia} urlCanonico="/2021/08/26/molecula-em-veneno-de-cobra-inibe-o-novo-coronavirus-aponta-pesquisa-da-unesp-de-araraquara/" />
