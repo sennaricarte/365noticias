@@ -4,8 +4,9 @@ description: "Operação Natal vai até domingo (27) com foco em lotação, cint
 editoria: cidades
 author: redacao
 publishedAt: 2026-12-24T12:30:00-03:00
-image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/0000_Cadeirinha.JPG/1280px-0000_Cadeirinha.JPG"
-imageCredit: "Eugenio Hansen, OFS / Wikimedia Commons (CC BY-SA 3.0)"
+updatedAt: 2026-12-24T10:47:00-03:00
+image: "https://images.pexels.com/photos/40541272/pexels-photo-40541272/free-photo-of-estrada-panoramica-com-carros-e-caminhoes.jpeg?auto=compress&w=1260&h=750&dpr=1"
+imageCredit: "Foto: IRINA/Pexels (foto ilustrativa)"
 sourceName: "Polícia Rodoviária Federal (PRF)"
 sourceUrl: "https://www.gov.br/prf/pt-br/noticias/nacionais/2026/dezembro/prf-inicia-operacao-de-natal-com-foco-na-seguranca-de-viagens-em-familia"
 tags: ["prf", "estradas", "natal", "trânsito", "segurança", "dia a dia"]
@@ -29,4 +30,4 @@ As recomendações da PRF para quem pega a estrada neste feriado são diretas: r
 
 *Com informações da Polícia Rodoviária Federal, em comunicado publicado em 23 de dezembro de 2026.*
 
-*Foto ilustrativa: [Eugenio Hansen, OFS](https://commons.wikimedia.org/wiki/File:0000_Cadeirinha.JPG) / Wikimedia Commons ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)).*
+*Foto ilustrativa: [IRINA](https://www.pexels.com/pt-br/foto/estrada-panoramica-com-carros-e-caminhoes-40541272/) / Pexels.*
