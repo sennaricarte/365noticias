@@ -4,6 +4,9 @@ description: "Portaria do Ministério do Desenvolvimento Social concentra os rep
 editoria: economia
 author: redacao
 publishedAt: 2026-12-25T15:00:00-03:00
+updatedAt: 2026-12-25T08:46:00-03:00
+image: "https://images.pexels.com/photos/3985062/pexels-photo-3985062.jpeg?auto=compress&w=1260&h=750&dpr=1"
+imageCredit: "Foto: Gustavo Fring/Pexels (foto ilustrativa)"
 sourceName: "Ministério do Desenvolvimento e Assistência Social (Portaria nº 1.243/2026)"
 sourceUrl: "https://economia.uol.com.br/noticias/redacao/2026/12/24/calendario-do-bolsa-familia-2027-e-confirmado-veja-datas-e-novas-regras.ghtm"
 tags: ["bolsa família", "benefícios", "calendário", "dia a dia"]
@@ -28,3 +31,5 @@ O programa começa 2027 mantendo o valor mínimo de R$ 691 por família. Também
 A Secretaria Nacional de Renda de Cidadania poderá ajustar datas se necessário, em acordo prévio com o agente operador do programa. Para a família, a recomendação prática é conferir o final do NIS no cartão e marcar a nova data: quem recebia no fim da fila, por volta do décimo dia útil, passa a receber bem mais cedo no mês.
 
 *Com informações do Ministério do Desenvolvimento e Assistência Social, a partir da Portaria nº 1.243/2026.*
+
+*Foto ilustrativa: [Gustavo Fring](https://www.pexels.com/pt-br/foto/familia-fazendo-compras-na-mercearia-3985062/) / Pexels.*
