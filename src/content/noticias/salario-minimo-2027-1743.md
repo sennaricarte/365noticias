@@ -4,6 +4,9 @@ description: "Decreto publicado em edição extra do Diário Oficial fixa o novo
 editoria: economia
 author: redacao
 publishedAt: 2026-12-25T10:30:00-03:00
+updatedAt: 2026-12-25T08:37:00-03:00
+image: "https://images.pexels.com/photos/7542862/pexels-photo-7542862.jpeg?auto=compress&w=1260&h=750&dpr=1"
+imageCredit: "Foto: Daniel Dan/Pexels (foto ilustrativa)"
 sourceName: "Decreto nº 13.219/2026 (Diário Oficial da União)"
 sourceUrl: "https://tendencia-news.com.br/noticia/salario-minimo-2027-r-1743-decreto-publicado"
 tags: ["salário mínimo", "inss", "bpc", "abono salarial", "dia a dia"]
@@ -28,3 +31,5 @@ Para quem recebe o piso pelo trabalho, o aumento aparece, em geral, no pagamento
 Quem contribui como MEI também sente o reajuste: a contribuição mensal comum, de 5% do salário mínimo, passa a ser calculada sobre R$ 1.743 a partir da competência de janeiro.
 
 *Com informações do Decreto nº 13.219/2026, publicado no Diário Oficial da União em 23 de dezembro de 2026.*
+
+*Foto ilustrativa: [Daniel Dan](https://www.pexels.com/pt-br/foto/tilt-shift-tilt-and-shift-dinheiro-moeda-7542862/) / Pexels.*
