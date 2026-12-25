@@ -4,6 +4,9 @@ description: "Em rede nacional na véspera de Natal, presidente celebrou o fim d
 editoria: brasil
 author: redacao
 publishedAt: 2026-12-25T09:00:00-03:00
+updatedAt: 2026-12-25T08:35:00-03:00
+image: "https://images.pexels.com/photos/40046975/pexels-photo-40046975/free-photo-of-onibus-na-rua-urbana-da-urca-rio-de-janeiro.jpeg?auto=compress&w=1260&h=750&dpr=1"
+imageCredit: "Foto: Anderson Alves/Pexels (foto ilustrativa)"
 sourceName: "Agência Brasil e Agência Gov (pronunciamento oficial)"
 sourceUrl: "https://13news.com.br/pronunciamento-presidente-lula-natal-2026/"
 tags: ["lula", "pronunciamento", "tarifa zero", "transporte público", "cesta básica", "dia a dia"]
@@ -28,3 +31,5 @@ No trecho dedicado à segurança pública, Lula apontou o enfrentamento às fac�
 Para o leitor, o que fica do discurso são dois anúncios práticos para acompanhar em 2027: se e quando a tarifa zero de fim de semana sai do papel na sua cidade, e como o fim do imposto sobre a cesta básica aparece, de fato, no preço dos alimentos. Os dois dependem de regulamentação e de execução ao longo do ano.
 
 *Com informações da Agência Brasil e da Agência Gov, a partir do pronunciamento oficial de 24 de dezembro de 2026.*
+
+*Foto ilustrativa: [Anderson Alves](https://www.pexels.com/pt-br/foto/onibus-na-rua-urbana-da-urca-rio-de-janeiro-40046975/) / Pexels.*
