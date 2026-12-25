@@ -4,6 +4,9 @@ description: "Chuvas e nível dos reservatórios permitem manter a bandeira verd
 editoria: economia
 author: redacao
 publishedAt: 2026-12-25T12:00:00-03:00
+updatedAt: 2026-12-25T08:38:00-03:00
+image: "https://images.pexels.com/photos/341013/pexels-photo-341013.jpeg?auto=compress&w=1260&h=750&dpr=1"
+imageCredit: "Foto: Isabella Mendes/Pexels (foto ilustrativa)"
 sourceName: "Aneel (Agência Nacional de Energia Elétrica)"
 sourceUrl: "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/ano-novo-comeca-com-bandeira-tarifaria-verde-em-janeiro"
 tags: ["conta de luz", "aneel", "bandeira tarifária", "energia", "dia a dia"]
@@ -28,3 +31,5 @@ A manutenção da bandeira verde acontece mesmo com a previsão de forte aumento
 A cor da bandeira é definida mês a mês, sempre no fim do mês anterior. A decisão anunciada agora cobre apenas janeiro; a bandeira de fevereiro será divulgada pela Aneel no fim de janeiro, conforme a evolução das chuvas e dos reservatórios. Para o orçamento da casa, a leitura prática é simples: janeiro não terá o custo extra, mas nada está garantido para os meses seguintes.
 
 *Com informações da Aneel, divulgadas em 23 de dezembro de 2026.*
+
+*Foto ilustrativa: [Isabella Mendes](https://www.pexels.com/pt-br/foto/lampada-de-led-341013/) / Pexels.*
