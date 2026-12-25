@@ -4,6 +4,9 @@ description: "Ministério do Trabalho informa que R$ 263,3 milhões do abono ref
 editoria: economia
 author: redacao
 publishedAt: 2026-12-25T13:30:00-03:00
+updatedAt: 2026-12-25T08:42:00-03:00
+image: "https://images.pexels.com/photos/6310123/pexels-photo-6310123.jpeg?auto=compress&w=1260&h=750&dpr=1"
+imageCredit: "Foto: Ivo Brasil/Pexels (foto ilustrativa)"
 sourceName: "Ministério do Trabalho e Emprego"
 sourceUrl: "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/mais-de-r-263-milhoes-do-abono-salarial-2026-ainda-estao-disponiveis-para-saque"
 tags: ["abono salarial", "pis", "pasep", "trabalho", "dia a dia"]
@@ -28,3 +31,5 @@ Não de imediato. O fim do calendário em 30 de dezembro não apaga o direito: p
 O próximo calendário, referente ao trabalho de 2025, já foi divulgado pelo ministério: a consulta ao direito abre em 5 de fevereiro de 2027.
 
 *Com informações do Ministério do Trabalho e Emprego, divulgadas em 22 de dezembro de 2026.*
+
+*Foto ilustrativa: [Ivo Brasil](https://www.pexels.com/pt-br/foto/dinheiro-moeda-grana-poupanca-6310123/) / Pexels.*
