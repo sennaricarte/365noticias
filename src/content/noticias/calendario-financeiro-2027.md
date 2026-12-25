@@ -4,6 +4,9 @@ description: "Salário mínimo novo, Bolsa Família em 4 dias, IPVA em janeiro, 
 editoria: economia
 author: redacao
 publishedAt: 2026-12-25T18:00:00-03:00
+updatedAt: 2026-12-25T08:48:00-03:00
+image: "https://images.pexels.com/photos/6929012/pexels-photo-6929012.jpeg?auto=compress&w=1260&h=750&dpr=1"
+imageCredit: "Foto: Leeloo The First/Pexels (foto ilustrativa)"
 sourceName: "Decretos e portarias oficiais (Diário Oficial da União), Aneel, MDS, MTE e Sefaz-SP"
 sourceUrl: "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/ano-novo-comeca-com-bandeira-tarifaria-verde-em-janeiro"
 tags: ["calendário financeiro", "2027", "salário mínimo", "bolsa família", "ipva", "feriados", "dia a dia"]
@@ -50,3 +53,5 @@ Nem tudo está fechado. O calendário de restituição do Imposto de Renda 2027,
 Este guia é atualizado a cada divulgação oficial. Se uma data mudar por decreto ou portaria, a correção entra aqui, com o registro do que mudou.
 
 *Fontes: Decreto nº 13.219/2026 e Portaria MDS nº 1.243/2026 (Diário Oficial da União); Aneel; Ministério do Trabalho e Emprego; Sefaz-SP (Decreto estadual nº 70.960/2026); acordo homologado pelo STF em 21 de dezembro de 2026.*
+
+*Foto ilustrativa: [Leeloo The First](https://www.pexels.com/pt-br/foto/smartphone-clipes-de-papel-calendario-calculadora-6929012/) / Pexels.*

@@ -4,6 +4,9 @@ description: "Decreto assinado na quarta (23) concede perdão ou redução de pe
 editoria: brasil
 author: redacao
 publishedAt: 2026-12-25T16:30:00-03:00
+updatedAt: 2026-12-25T08:48:00-03:00
+image: "https://images.pexels.com/photos/6077447/pexels-photo-6077447.jpeg?auto=compress&w=1260&h=750&dpr=1"
+imageCredit: "Foto: KATRIN BOLOVTSOVA/Pexels (foto ilustrativa)"
 sourceName: "Agência Brasil, com o Decreto nº 13.218/2026"
 sourceUrl: "https://www.evanews.com.br/noticia/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia-oypxwv"
 tags: ["indulto", "justiça", "decreto", "natal"]
@@ -28,3 +31,5 @@ Do outro lado, o decreto alcança principalmente pessoas condenadas por crimes s
 A principal mudança em relação ao decreto de 2025 é a inclusão dos dois crimes da Lei Antifacção, voltados contra organizações criminosas ultraviolentas, grupos paramilitares e milícias privadas. Na estrutura, nas exclusões e nas frações de pena, o texto deste ano repete o do ano passado.
 
 *Com informações da Agência Brasil, a partir do Decreto nº 13.218/2026.*
+
+*Foto ilustrativa: [KATRIN BOLOVTSOVA](https://www.pexels.com/pt-br/foto/pessoa-mesa-borrao-mancha-6077447/) / Pexels.*
