@@ -1,9 +1,10 @@
 ---
 title: "Fonoaudiólogo em casa: quando a visita domiciliar ajuda e como funciona"
-description: "Guia de serviço sobre o atendimento fonoaudiológico domiciliar: o que o profissional trata, para quem a visita em casa faz sentido, como é a avaliação, o que SUS e plano de saúde cobrem e como conferir o registro do profissional."
+description: "Guia de serviço sobre o atendimento fonoaudiológico domiciliar: o que o profissional trata, para quem a visita em casa faz sentido, como é a avaliação, o que o plano de saúde cobre e como conferir o registro do profissional."
 editoria: saude-educacao
 author: redacao
 publishedAt: 2027-01-02T11:45:00-03:00
+updatedAt: 2027-01-02T12:04:00-03:00
 image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Audiologist%2C_2015.jpg/1280px-Audiologist%2C_2015.jpg"
 imageCredit: "Foto: Bundesinnung Hörakustiker, via Wikimedia Commons (CC BY-SA 2.0)"
 sourceName: "Biblioteca Virtual em Saúde do Ministério da Saúde, Lei nº 6.965/1981 e Agência Nacional de Saúde Suplementar (ANS)"
@@ -39,9 +40,7 @@ Não existe uma frequência única que sirva para todo mundo. Há casos de sess�
 
 Entre uma sessão e outra, o trabalho continua em casa. Exercícios de fala, cuidados com a consistência dos alimentos, treino de uso do aparelho auditivo e mudanças simples na forma de conversar fazem parte do tratamento. Por isso, a presença de quem convive com o paciente durante a visita costuma ajudar: a família ouve a orientação direto da fonte e aprende o que fazer nos outros dias da semana.
 
-## SUS e plano de saúde: o que é coberto
-
-No SUS, a porta de entrada é a unidade básica de saúde, que avalia e encaminha para os serviços de reabilitação da rede. Para pessoas acamadas ou com limitação importante de mobilidade e quadros mais complexos, existe o Serviço de Atenção Domiciliar, conhecido pelo programa Melhor em Casa, com equipes multiprofissionais que visitam o domicílio. A entrada depende de avaliação de elegibilidade e da oferta do serviço no município, porque nem toda cidade conta com a equipe completa.
+## Plano de saúde: o que é coberto
 
 Nos planos de saúde, a consulta e a sessão com fonoaudiólogo fazem parte do rol de procedimentos da Agência Nacional de Saúde Suplementar, a ANS. Desde agosto de 2022, com a Resolução Normativa nº 541, caiu o limite de sessões que existia por diagnóstico: a cobertura passou a ser em número ilimitado, conforme a indicação do médico assistente, para quem tem plano com cobertura ambulatorial. O que o rol garante é a sessão, e não necessariamente o atendimento no domicílio. A visita em casa pela operadora depende do contrato e da rede credenciada, então vale perguntar antes de contratar um profissional particular contando com reembolso.
 
@@ -55,6 +54,6 @@ Desconfie de promessa de cura rápida, de pacote fechado vendido antes da avalia
 
 Alguns sinais pedem avaliação médica primeiro, e não apenas terapia. Perda de audição de repente, dor ou secreção no ouvido, tontura forte e zumbido só de um lado merecem consulta com otorrinolaringologista. Engasgos frequentes, tosse ao comer ou beber, voz molhada depois de engolir, perda de peso sem explicação e pneumonias repetidas podem indicar problema de deglutição e precisam de investigação. Rouquidão que não melhora também deve ser examinada. E dificuldade súbita para falar ou entender, principalmente junto com fraqueza de um lado do corpo, é sinal de emergência: ligue para o 192.
 
-Este guia é informativo e não substitui a avaliação de um profissional de saúde. Se você ou alguém da família tem dificuldade para falar, ouvir, engolir ou se comunicar, o caminho é buscar avaliação, seja na unidade básica de saúde, no plano ou com um fonoaudiólogo de confiança, em casa ou na clínica.
+Este guia é informativo e não substitui a avaliação de um profissional de saúde. Se você ou alguém da família tem dificuldade para falar, ouvir, engolir ou se comunicar, o caminho é buscar avaliação, seja pelo plano ou com um fonoaudiólogo de confiança, em casa ou na clínica.
 
 *Foto ilustrativa de avaliação auditiva: Bundesinnung Hörakustiker, via Wikimedia Commons (CC BY-SA 2.0).*
